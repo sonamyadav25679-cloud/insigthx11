@@ -1,0 +1,9 @@
+OCR service is taking longer than expected.
+You can:
+1. Try again with a different file
+2. Enter text manually in the next step
+3. Use sample data to test the flow
+Error: DioException [bad response]: This exception was thrown because the response has a status code of 404 and RequestOptions.validateStatus was configured to throw for this status code.
+"The status code of 404 has the following meaning: ""Client error - the request contains bad syntax or cannot be fulfilled"""
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
